@@ -82,6 +82,7 @@ from ._aftership import AftershipIcon
 from ._agentskills import AgentSkillsIcon
 from ._agora import AgoraIcon
 from ._aidungeon import AiDungeonIcon
+from ._aisdk import AiSdkIcon
 from ._aib import AibIcon
 from ._aiohttp import AiohttpIcon
 from ._aiqfome import AiqfomeIcon
@@ -429,6 +430,7 @@ from ._brex import BrexIcon
 from ._bricks import BricksIcon
 from ._britishairways import BritishAirwaysIcon
 from ._broadcom import BroadcomIcon
+from ._browserslist import BrowserslistIcon
 from ._bruno import BrunoIcon
 from ._bsd import BsdIcon
 from ._bspwm import BspwmIcon
@@ -936,6 +938,7 @@ from ._ethiopianairlines import EthiopianAirlinesIcon
 from ._etihadairways import EtihadAirwaysIcon
 from ._etsy import EtsyIcon
 from ._europeanunion import EuropeanUnionIcon
+from ._eve import EveIcon
 from ._eventstore import EventStoreIcon
 from ._evernote import EvernoteIcon
 from ._everydotorg import EverydotorgIcon
@@ -2162,6 +2165,7 @@ from ._opentofu import OpentofuIcon
 from ._opentui import OpentuiIcon
 from ._openverse import OpenverseIcon
 from ._openvpn import OpenvpnIcon
+from ._openvsx import OpenvsxIcon
 from ._openwrt import OpenwrtIcon
 from ._openzeppelin import OpenzeppelinIcon
 from ._openzfs import OpenzfsIcon
@@ -3564,6 +3568,7 @@ ICONS: "Final[IconCollection]" = IconCollection({
     'agentskills': AgentSkillsIcon,
     'agora': AgoraIcon,
     'aidungeon': AiDungeonIcon,
+    'aisdk': AiSdkIcon,
     'aib': AibIcon,
     'aiohttp': AiohttpIcon,
     'aiqfome': AiqfomeIcon,
@@ -3911,6 +3916,7 @@ ICONS: "Final[IconCollection]" = IconCollection({
     'bricks': BricksIcon,
     'britishairways': BritishAirwaysIcon,
     'broadcom': BroadcomIcon,
+    'browserslist': BrowserslistIcon,
     'bruno': BrunoIcon,
     'bsd': BsdIcon,
     'bspwm': BspwmIcon,
@@ -4418,6 +4424,7 @@ ICONS: "Final[IconCollection]" = IconCollection({
     'etihadairways': EtihadAirwaysIcon,
     'etsy': EtsyIcon,
     'europeanunion': EuropeanUnionIcon,
+    'eve': EveIcon,
     'eventstore': EventStoreIcon,
     'evernote': EvernoteIcon,
     'everydotorg': EverydotorgIcon,
@@ -5640,6 +5647,7 @@ ICONS: "Final[IconCollection]" = IconCollection({
     'opentui': OpentuiIcon,
     'openverse': OpenverseIcon,
     'openvpn': OpenvpnIcon,
+    'openvsx': OpenvsxIcon,
     'openwrt': OpenwrtIcon,
     'openzeppelin': OpenzeppelinIcon,
     'openzfs': OpenzfsIcon,

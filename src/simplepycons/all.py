@@ -82,6 +82,7 @@ from ._aftership import AftershipIcon
 from ._agentskills import AgentSkillsIcon
 from ._agora import AgoraIcon
 from ._aidungeon import AiDungeonIcon
+from ._aisdk import AiSdkIcon
 from ._aib import AibIcon
 from ._aiohttp import AiohttpIcon
 from ._aiqfome import AiqfomeIcon
@@ -429,6 +430,7 @@ from ._brex import BrexIcon
 from ._bricks import BricksIcon
 from ._britishairways import BritishAirwaysIcon
 from ._broadcom import BroadcomIcon
+from ._browserslist import BrowserslistIcon
 from ._bruno import BrunoIcon
 from ._bsd import BsdIcon
 from ._bspwm import BspwmIcon
@@ -936,6 +938,7 @@ from ._ethiopianairlines import EthiopianAirlinesIcon
 from ._etihadairways import EtihadAirwaysIcon
 from ._etsy import EtsyIcon
 from ._europeanunion import EuropeanUnionIcon
+from ._eve import EveIcon
 from ._eventstore import EventStoreIcon
 from ._evernote import EvernoteIcon
 from ._everydotorg import EverydotorgIcon
@@ -2162,6 +2165,7 @@ from ._opentofu import OpentofuIcon
 from ._opentui import OpentuiIcon
 from ._openverse import OpenverseIcon
 from ._openvpn import OpenvpnIcon
+from ._openvsx import OpenvsxIcon
 from ._openwrt import OpenwrtIcon
 from ._openzeppelin import OpenzeppelinIcon
 from ._openzfs import OpenzfsIcon
@@ -3564,6 +3568,7 @@ ALL_ICONS: "Final[list[str]]" = [
     AgentSkillsIcon.__name__,
     AgoraIcon.__name__,
     AiDungeonIcon.__name__,
+    AiSdkIcon.__name__,
     AibIcon.__name__,
     AiohttpIcon.__name__,
     AiqfomeIcon.__name__,
@@ -3912,6 +3917,7 @@ ALL_ICONS: "Final[list[str]]" = [
     BricksIcon.__name__,
     BritishAirwaysIcon.__name__,
     BroadcomIcon.__name__,
+    BrowserslistIcon.__name__,
     BrunoIcon.__name__,
     BsdIcon.__name__,
     BspwmIcon.__name__,
@@ -4419,6 +4425,7 @@ ALL_ICONS: "Final[list[str]]" = [
     EtihadAirwaysIcon.__name__,
     EtsyIcon.__name__,
     EuropeanUnionIcon.__name__,
+    EveIcon.__name__,
     EventStoreIcon.__name__,
     EvernoteIcon.__name__,
     EverydotorgIcon.__name__,
@@ -5645,6 +5652,7 @@ ALL_ICONS: "Final[list[str]]" = [
     OpentuiIcon.__name__,
     OpenverseIcon.__name__,
     OpenvpnIcon.__name__,
+    OpenvsxIcon.__name__,
     OpenwrtIcon.__name__,
     OpenzeppelinIcon.__name__,
     OpenzfsIcon.__name__,

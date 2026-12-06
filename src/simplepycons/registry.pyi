@@ -427,6 +427,7 @@ class _IconCollection:
     get_brandfetch_icon: "Final[IconFactory]"
     get_brandfolder_icon: "Final[IconFactory]"
     get_brave_icon: "Final[IconFactory]"
+    get_braveorigin_icon: "Final[IconFactory]"
     get_breaker_icon: "Final[IconFactory]"
     get_brenntag_icon: "Final[IconFactory]"
     get_brevo_icon: "Final[IconFactory]"

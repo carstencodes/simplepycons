@@ -423,6 +423,7 @@ from ._braintrust import BraintrustIcon
 from ._brandfetch import BrandfetchIcon
 from ._brandfolder import BrandfolderIcon
 from ._brave import BraveIcon
+from ._braveorigin import BraveOriginIcon
 from ._breaker import BreakerIcon
 from ._brenntag import BrenntagIcon
 from ._brevo import BrevoIcon
@@ -3909,6 +3910,7 @@ ICONS: "Final[IconCollection]" = IconCollection({
     'brandfetch': BrandfetchIcon,
     'brandfolder': BrandfolderIcon,
     'brave': BraveIcon,
+    'braveorigin': BraveOriginIcon,
     'breaker': BreakerIcon,
     'brenntag': BrenntagIcon,
     'brevo': BrevoIcon,

@@ -423,6 +423,7 @@ from ._braintrust import BraintrustIcon
 from ._brandfetch import BrandfetchIcon
 from ._brandfolder import BrandfolderIcon
 from ._brave import BraveIcon
+from ._braveorigin import BraveOriginIcon
 from ._breaker import BreakerIcon
 from ._brenntag import BrenntagIcon
 from ._brevo import BrevoIcon
@@ -3910,6 +3911,7 @@ ALL_ICONS: "Final[list[str]]" = [
     BrandfetchIcon.__name__,
     BrandfolderIcon.__name__,
     BraveIcon.__name__,
+    BraveOriginIcon.__name__,
     BreakerIcon.__name__,
     BrenntagIcon.__name__,
     BrevoIcon.__name__,

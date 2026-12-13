@@ -3147,6 +3147,7 @@ class _IconCollection:
     get_tui_icon: "Final[IconFactory]"
     get_tumblr_icon: "Final[IconFactory]"
     get_turbo_icon: "Final[IconFactory]"
+    get_turbopack_icon: "Final[IconFactory]"
     get_turborepo_icon: "Final[IconFactory]"
     get_turbosquid_icon: "Final[IconFactory]"
     get_turkishairlines_icon: "Final[IconFactory]"

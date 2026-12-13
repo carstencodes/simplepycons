@@ -3147,6 +3147,7 @@ from ._tubi import TubiIcon
 from ._tui import TuiIcon
 from ._tumblr import TumblrIcon
 from ._turbo import TurboIcon
+from ._turbopack import TurbopackIcon
 from ._turborepo import TurborepoIcon
 from ._turbosquid import TurbosquidIcon
 from ._turkishairlines import TurkishAirlinesIcon
@@ -6630,6 +6631,7 @@ ICONS: "Final[IconCollection]" = IconCollection({
     'tui': TuiIcon,
     'tumblr': TumblrIcon,
     'turbo': TurboIcon,
+    'turbopack': TurbopackIcon,
     'turborepo': TurborepoIcon,
     'turbosquid': TurbosquidIcon,
     'turkishairlines': TurkishAirlinesIcon,

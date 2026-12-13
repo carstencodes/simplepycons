@@ -3147,6 +3147,7 @@ from ._tubi import TubiIcon
 from ._tui import TuiIcon
 from ._tumblr import TumblrIcon
 from ._turbo import TurboIcon
+from ._turbopack import TurbopackIcon
 from ._turborepo import TurborepoIcon
 from ._turbosquid import TurbosquidIcon
 from ._turkishairlines import TurkishAirlinesIcon
@@ -6636,6 +6637,7 @@ ALL_ICONS: "Final[list[str]]" = [
     TuiIcon.__name__,
     TumblrIcon.__name__,
     TurboIcon.__name__,
+    TurbopackIcon.__name__,
     TurborepoIcon.__name__,
     TurbosquidIcon.__name__,
     TurkishAirlinesIcon.__name__,

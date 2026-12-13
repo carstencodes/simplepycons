@@ -37,7 +37,7 @@ class TataConsultancyServicesIcon(Icon):
 
     @property
     def primary_color(self) -> "str":
-        return "#EE3984"
+        return "#000000"
 
     @property
     def raw_svg(self) -> "str":
@@ -74,14 +74,14 @@ class TataConsultancyServicesIcon(Icon):
 
     @property
     def guidelines_url(self) -> "str | None":
-        _value: "str" = ''''''
+        _value: "str" = '''https://www.tcs.com/who-we-are/tcs-brand/tcs-'''
         if len(_value) > 0:
             return _value
         return None
 
     @property
     def source(self) -> "str":
-        return ''''''
+        return '''https://www.tcs.com/who-we-are/tcs-brand/tcs-'''
 
     @property
     def license(self) -> "tuple[str | None, str | None]":

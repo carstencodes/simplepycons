@@ -2753,12 +2753,14 @@ from ._simkl import SimklIcon
 from ._simpleanalytics import SimpleAnalyticsIcon
 from ._simpleicons import SimpleIconsIcon
 from ._simpleiconscdn import SimpleIconsCdnIcon
+from ._simpleiconsstandard import SimpleIconsStandardIcon
 from ._simplelocalize import SimplelocalizeIcon
 from ._simplelogin import SimpleloginIcon
 from ._simplenote import SimplenoteIcon
 from ._simplex import SimplexIcon
 from ._sinaweibo import SinaWeiboIcon
 from ._singaporeairlines import SingaporeAirlinesIcon
+from ._singlepath import SinglepathIcon
 from ._singlestore import SinglestoreIcon
 from ._sitecore import SitecoreIcon
 from ._sitepoint import SitepointIcon
@@ -6237,12 +6239,14 @@ ICONS: "Final[IconCollection]" = IconCollection({
     'simpleanalytics': SimpleAnalyticsIcon,
     'simpleicons': SimpleIconsIcon,
     'simpleiconscdn': SimpleIconsCdnIcon,
+    'simpleiconsstandard': SimpleIconsStandardIcon,
     'simplelocalize': SimplelocalizeIcon,
     'simplelogin': SimpleloginIcon,
     'simplenote': SimplenoteIcon,
     'simplex': SimplexIcon,
     'sinaweibo': SinaWeiboIcon,
     'singaporeairlines': SingaporeAirlinesIcon,
+    'singlepath': SinglepathIcon,
     'singlestore': SinglestoreIcon,
     'sitecore': SitecoreIcon,
     'sitepoint': SitepointIcon,

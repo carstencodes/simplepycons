@@ -2753,12 +2753,14 @@ from ._simkl import SimklIcon
 from ._simpleanalytics import SimpleAnalyticsIcon
 from ._simpleicons import SimpleIconsIcon
 from ._simpleiconscdn import SimpleIconsCdnIcon
+from ._simpleiconsstandard import SimpleIconsStandardIcon
 from ._simplelocalize import SimplelocalizeIcon
 from ._simplelogin import SimpleloginIcon
 from ._simplenote import SimplenoteIcon
 from ._simplex import SimplexIcon
 from ._sinaweibo import SinaWeiboIcon
 from ._singaporeairlines import SingaporeAirlinesIcon
+from ._singlepath import SinglepathIcon
 from ._singlestore import SinglestoreIcon
 from ._sitecore import SitecoreIcon
 from ._sitepoint import SitepointIcon
@@ -6242,12 +6244,14 @@ ALL_ICONS: "Final[list[str]]" = [
     SimpleAnalyticsIcon.__name__,
     SimpleIconsIcon.__name__,
     SimpleIconsCdnIcon.__name__,
+    SimpleIconsStandardIcon.__name__,
     SimplelocalizeIcon.__name__,
     SimpleloginIcon.__name__,
     SimplenoteIcon.__name__,
     SimplexIcon.__name__,
     SinaWeiboIcon.__name__,
     SingaporeAirlinesIcon.__name__,
+    SinglepathIcon.__name__,
     SinglestoreIcon.__name__,
     SitecoreIcon.__name__,
     SitepointIcon.__name__,
